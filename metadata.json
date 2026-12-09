@@ -1,0 +1,6 @@
+{
+  "name": "Super Jarvis",
+  "description": "Futuristic Android AI assistant powered by OpenAI GPT with English and Hindi voice control, screen understanding, and permitted phone automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Super Jarvis</string>
+    <string name="accessibility_service_label">Super Jarvis Automation</string>
+    <string name="accessibility_service_description">Allows Super Jarvis to understand on-screen text and perform hands-free scrolling, navigation, or button taps strictly when you command it.</string>
+    <string name="notification_service_label">Super Jarvis Notification Reader</string>
+
+    <string name="nav_core">Core</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_system">System</string>
+
+    <string name="cd_jarvis_core_banner">Super Jarvis holographic command banner</string>
+    <string name="cd_voice_button">Toggle voice listening</string>
+    <string name="cd_attach_image">Attach image for visual analysis</string>
+    <string name="cd_send_command">Send message or command</string>
+    <string name="cd_speak_response">Speak response aloud</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_remove_image">Remove attached image</string>
+    <string name="cd_copy_code">Copy code snippet</string>
+
+    <string name="accessibility_disclosure_title">Accessibility Permission Disclosure</string>
+    <string name="accessibility_disclosure_body">Super Jarvis uses Android Accessibility Service solely to read visible on-screen text when you ask for screen understanding, and to perform hands-free scrolling, navigation, or button clicks on your explicit command. Screen data is never collected in the background, and sensitive actions always ask for your confirmation.</string>
+    <string name="confirm_action_title">Confirm Phone Action</string>
+    <string name="action_approve">Approve &amp; Execute</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_open_settings">Open Settings</string>
+</resources>
